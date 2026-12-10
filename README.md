@@ -47,3 +47,8 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 ## License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
+
+## Documentation
+
+<https://go-grafana-toolkit.runetes.dev/>, built from [`site/`](site/) and published by
+[`.github/workflows/pages.yml`](.github/workflows/pages.yml) on a push to `main`.
