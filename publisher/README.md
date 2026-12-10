@@ -70,7 +70,7 @@ The publisher supports two modes:
 package main
 
 import (
-    "github.com/adevinta/go-grafana-toolkit/publisher"
+    "github.com/runetes/go-grafana-toolkit/publisher"
     "log"
 )
 

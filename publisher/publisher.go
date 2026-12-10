@@ -13,9 +13,9 @@ import (
 	"strings"
 	"time"
 
-	grafana "github.com/adevinta/go-grafana-toolkit/client"
-	log "github.com/adevinta/go-log-toolkit"
-	system "github.com/adevinta/go-system-toolkit"
+	grafana "github.com/runetes/go-grafana-toolkit/client"
+	log "github.com/runetes/go-log-toolkit"
+	system "github.com/runetes/go-system-toolkit"
 	"github.com/cenk/backoff"
 	"github.com/spf13/afero"
 	"gopkg.in/yaml.v3"

@@ -1,13 +1,14 @@
-module github.com/adevinta/go-grafana-toolkit/publisher
+module github.com/runetes/go-grafana-toolkit/publisher
 
 go 1.23.4
 
 require (
-	github.com/adevinta/go-grafana-toolkit/client v0.0.0-20250807090056-ecd000f9a63e
-	github.com/adevinta/go-log-toolkit v0.0.0-20241010122356-50ef5e036d19
-	github.com/adevinta/go-system-toolkit v0.0.0-20240912143443-133d8c380cfc
-	github.com/adevinta/go-testutils-toolkit v0.0.0-20240913074508-af35ec32d0a7
+	github.com/cenk/backoff v2.2.1+incompatible
 	github.com/grafana/grafana-openapi-client-go v0.0.0-20250108132429-8d7e1f158f65
+	github.com/runetes/go-grafana-toolkit/client v0.0.0-20261210124431-c1e5089298ce
+	github.com/runetes/go-log-toolkit v0.0.0-20261210124131-e5a18c931fd4
+	github.com/runetes/go-system-toolkit v0.0.0-20261210124107-62caeb841d42
+	github.com/runetes/go-testutils-toolkit v0.0.0-20261210124132-8fbc03c9dcee
 	github.com/spf13/afero v1.12.0
 	github.com/stretchr/testify v1.9.0
 	gopkg.in/yaml.v3 v3.0.1
@@ -15,7 +16,6 @@ require (
 
 require (
 	github.com/asaskevich/govalidator v0.0.0-20230301143203-a9d515a09cc2 // indirect
-	github.com/cenk/backoff v2.2.1+incompatible // indirect
 	github.com/davecgh/go-spew v1.1.1 // indirect
 	github.com/go-logr/logr v1.4.2 // indirect
 	github.com/go-logr/stdr v1.2.2 // indirect

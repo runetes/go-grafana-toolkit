@@ -31,8 +31,8 @@ A Go module that provides a convenient wrapper around:
 1. Import the modules in your Go code:
    ```go
    import (
-       "github.com/adevinta/go-grafana-toolkit/publisher"
-       "github.com/adevinta/go-grafana-toolkit/client"
+       "github.com/runetes/go-grafana-toolkit/publisher"
+       "github.com/runetes/go-grafana-toolkit/client"
    )
    ```
 
