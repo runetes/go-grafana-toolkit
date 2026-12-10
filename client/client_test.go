@@ -7,7 +7,7 @@ import (
 	"os"
 	"testing"
 
-	testutils "github.com/adevinta/go-testutils-toolkit"
+	testutils "github.com/runetes/go-testutils-toolkit"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 )

@@ -9,7 +9,7 @@ import (
 	"os"
 	"time"
 
-	log "github.com/adevinta/go-log-toolkit"
+	log "github.com/runetes/go-log-toolkit"
 	"github.com/go-openapi/strfmt"
 	"github.com/grafana/grafana-com-public-clients/go/gcom"
 	"github.com/grafana/grafana-openapi-client-go/client"

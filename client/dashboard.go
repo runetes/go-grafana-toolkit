@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/adevinta/go-log-toolkit"
+	"github.com/runetes/go-log-toolkit"
 	"github.com/cenk/backoff"
 	"github.com/grafana/grafana-openapi-client-go/client/folders"
 	"github.com/grafana/grafana-openapi-client-go/client/search"
