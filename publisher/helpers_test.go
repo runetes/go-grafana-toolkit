@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"net/http"
 
-	grafana "github.com/adevinta/go-grafana-toolkit/client"
+	grafana "github.com/runetes/go-grafana-toolkit/client"
 	"github.com/grafana/grafana-openapi-client-go/client"
 	"github.com/stretchr/testify/mock"
 )

@@ -5,9 +5,9 @@ import (
 	"os"
 	"testing"
 
-	grafana "github.com/adevinta/go-grafana-toolkit/client"
-	system "github.com/adevinta/go-system-toolkit"
-	testutils "github.com/adevinta/go-testutils-toolkit"
+	grafana "github.com/runetes/go-grafana-toolkit/client"
+	system "github.com/runetes/go-system-toolkit"
+	testutils "github.com/runetes/go-testutils-toolkit"
 	"github.com/spf13/afero"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/mock"
